@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="毛茸专注事务所，用番茄钟、专注数据和小汪陪伴帮你温柔进入状态。"
+    />
+    <title>毛茸专注事务所</title>
+    <link rel="preload" href="./assets/figma/hero.png" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar" aria-label="主导航">
+        <a class="brand" href="#" aria-label="毛茸专注事务所首页">
+          <img src="./assets/figma/logo.png" alt="" />
+          <span>毛茸专注事务所</span>
+        </a>
+        <nav class="actions" aria-label="账户操作">
+          <a class="nav-button nav-button-secondary" href="#login">登录</a>
+          <a class="nav-button nav-button-primary" href="#focus">开始专注</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <h1 id="hero-title">毛茸专注事务所</h1>
+            <div class="intro">
+              <p>
+                在这里，软萌的雪纳瑞小汪会陪着你，用番茄钟帮你拆分任务，用灵动岛悄悄提醒进度，用温柔的陪伴消解专注的枯燥。
+              </p>
+              <p>
+                你可以一键开启常用任务，也可以自定义每一段专注时长，从 15 分钟到 90 分钟，从简单的小事开始，慢慢找回专注的节奏。
+              </p>
+              <p>从今天起，和小汪一起，</p>
+              <p>温和地、坚定地，把每一段专注时光，都变成属于自己的小进步。</p>
+            </div>
+            <div class="hero-actions">
+              <a class="cta cta-primary" id="focus" href="#features">立即专注</a>
+              <a class="cta cta-secondary" href="#features">查看本周情况</a>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <img src="./assets/figma/hero.png" alt="" />
+          </div>
+        </section>
+
+        <section class="feature-strip" id="features" aria-label="产品功能">
+          <article class="feature-card">
+            <img src="./assets/figma/icon-timer.png" alt="" />
+            <div>
+              <h2>番茄计时・温柔提醒</h2>
+              <p>15/30/45/60/90 分钟多档时长可选，告别拖延与分心</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="./assets/figma/icon-analytics.png" alt="" />
+            <div>
+              <h2>自助分析・日常复盘</h2>
+              <p>自动记录每日专注数据，生成清晰的日报与进度看板</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="./assets/figma/icon-dog.png" alt="" />
+            <div>
+              <h2>小汪陪伴・治愈加持</h2>
+              <p>桌面组件陪你专注，枯燥的任务变成和毛茸茸伙伴的约定</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="./assets/figma/icon-task.png" alt="" />
+            <div>
+              <h2>常用任务・一键启动</h2>
+              <p>把高频任务存成快捷卡片，让开始变得简单又轻松</p>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
